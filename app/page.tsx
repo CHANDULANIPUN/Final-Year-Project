@@ -32,7 +32,7 @@ const Page: FC<Props> = (props) => {
       <Hero />
       <Courses />
       <Reviews />
-      <FAQ />
+      <FAQ questions={[]} />
       <Footer />
     </div>
   );
