@@ -169,7 +169,7 @@ const CourseInformation: FC<Props> = ({
             <select
               name=""
               id=""
-              className={`${styles.input}`}
+              className={`${styles.input} dark:bg-black dark:text-white bg-white text-black`}
               value={courseInfo.category}
               onChange={(e: any) =>
                 setCourseInfo({ ...courseInfo, categories: e.target.value })
